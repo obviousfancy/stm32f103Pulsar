@@ -1,0 +1,11 @@
+# Datos locales del editor y de las herramientas
+.history/
+.copper/
+*.kicad_prl
+*.lck
+fp-info-cache
+*-backups/
+
+# Modelos 3D de LCSC/EasyEDA: sin licencia clara para redistribuirlos
+*.step
+*.wrl

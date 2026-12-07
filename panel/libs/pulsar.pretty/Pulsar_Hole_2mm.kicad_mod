@@ -1,0 +1,7 @@
+(footprint "Pulsar_Hole_2mm" (version 20241229) (generator "pulsar_gen") (layer "F.Cu")
+ (descr "UNIT Pulsar mounting hole, 2 mm non-plated")
+ (attr exclude_from_pos_files exclude_from_bom)
+ (property "Reference" "REF**" (at 0 -1.8) (layer "F.Fab") (effects (font (size 0.8 0.8) (thickness 0.15))))
+ (property "Value" "Pulsar_Hole_2mm" (at 0 1.8) (layer "F.Fab") (effects (font (size 0.8 0.8) (thickness 0.15))))
+ (pad "" np_thru_hole circle (at 0 0) (size 2 2) (drill 2) (layers "*.Cu" "*.Mask"))
+ (fp_circle (center 0 0) (end 1.15 0) (stroke (width 0.05) (type default)) (fill no) (layer "F.CrtYd")))
